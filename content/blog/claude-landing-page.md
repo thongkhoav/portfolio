@@ -67,28 +67,18 @@ Chưa code vội, hỏi mình nếu thiếu thông tin.
 
 Câu cuối giúp Claude hỏi lại những gì còn thiếu, thay vì tự đoán rồi viết sai về bạn.
 
-## Bước 4: Xem mẫu để biết mình thích kiểu gì
+## Bước 4: Cài một skill thiết kế
 
-Người mới thường khó hình dung mình muốn trang trông ra sao. Trước khi nhờ Claude làm, bạn lướt qua mấy trang mẫu miễn phí, thấy trang nào ưng thì **lưu link hoặc chụp màn hình** lại.
+**Skill** là một bộ hướng dẫn dạy AI làm tốt một việc cụ thể. Skill thiết kế giúp trang của bạn đẹp và có gu hơn, không bị nhìn "như AI làm". Bạn không cần biết skill cài ở đâu, cứ nhắn Claude tự cài.
 
-- [Vercel Templates, mục Portfolio](https://vercel.com/templates/portfolio)
-- [Astro Themes](https://astro.build/themes/), ví dụ Prima Persona, Astrofy
-- [Colorlib, các mẫu web miễn phí](https://colorlib.com/wp/free-website-templates/)
-
-Bạn chỉ lấy mẫu để tham khảo kiểu dáng. Chữ và ảnh trên trang của bạn vẫn là của bạn.
-
-## Bước 5: Cài một skill thiết kế, xin 3 mẫu
-
-**Skill** là một bộ hướng dẫn dạy AI làm tốt một việc cụ thể. Skill thiết kế giúp trang của bạn không bị nhìn "như AI làm". Bạn không cần biết skill cài ở đâu, cứ nhắn Claude tự cài.
-
-Chọn **một** skill thôi. Cài nhiều skill thiết kế cùng lúc thì chúng chỉ dẫn ngược nhau.
+Chọn **một** skill thiết kế thôi. Các skill này cùng tự bật khi bạn nhờ làm giao diện, cài hai cái thì chúng chỉ dẫn ngược nhau. Skill soát lỗi như Impeccable thì dùng kèm được, vì nó chỉ kiểm cái đã làm.
 
 | Skill | Hợp khi | Kho |
 |---|---|---|
 | frontend-design (của Anthropic) | Trang mới, chưa có ý gì: bắt AI chọn hướng thiết kế, kiểu chữ riêng trước khi code | [anthropics/skills](https://github.com/anthropics/skills) |
 | Taste | Landing page, portfolio cần "có gu", làm theo ảnh tham khảo bạn đưa | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
 | UI UX Pro Max | Chưa biết chọn màu, font: gợi ý phong cách, bảng màu, font theo ngành nghề | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
-| Impeccable | Đã có trang rồi, muốn soát lỗi thiết kế và đánh bóng lại | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
+| Impeccable (soát lỗi, dùng kèm được) | Đã có trang rồi, muốn soát lỗi thiết kế và đánh bóng lại | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
 
 Không biết chọn cái nào thì dùng frontend-design. Câu nhắn mẫu:
 
@@ -96,28 +86,34 @@ Không biết chọn cái nào thì dùng frontend-design. Câu nhắn mẫu:
 Cài skill frontend-design từ github.com/anthropics/skills cho project này.
 ```
 
-Rồi gửi Claude link hoặc ảnh mẫu bạn đã lưu ở bước 4:
+## Bước 5: Tham khảo web mẫu, gửi cho Claude
+
+Nếu chưa hình dung trang của mình trông ra sao thì lướt qua các trang sưu tầm web đẹp dưới đây. Không cần biết code, chỉ cần xem.
+
+- [One Page Love, mục Personal](https://onepagelove.com/genre/personal): hơn 400 trang giới thiệu cá nhân một trang, lọc được theo kiểu (tối giản, nhiều màu…) và theo màu. Dễ lướt nhất cho người mới.
+- [Land-book, mục Portfolio](https://land-book.com/design/portfolio): trang portfolio đẹp được chọn tay, cập nhật mỗi ngày.
+- [Framer, mẫu Portfolio](https://www.framer.com/marketplace/templates/categories/portfolio/): chia theo nghề như nghệ sĩ, nhiếp ảnh, CV, bấm vào xem được trang chạy thật. Nhiều mẫu ở đây là mẫu bán, bạn chỉ cần xem và chụp lại kiểu mình thích.
+
+Muốn xem những trang "đẹp nhất" thì có thêm [Awwwards, mục Portfolio](https://www.awwwards.com/websites/portfolio/), nhưng trang ở đó thường cầu kỳ, nhiều hiệu ứng, khó làm giống cho trang đầu tiên.
+
+Thấy trang nào ưng nhất thì gửi Claude link hoặc ảnh chụp, bảo nó làm theo:
 
 ```text
 Mình thích kiểu trang trong ảnh / link này: [dán link hoặc kéo ảnh vào].
-Dùng skill đó làm 3 mẫu landing page theo kiểu đó, mỗi mẫu một file HTML, rồi mở lên cho mình xem.
+Làm trang của mình theo kiểu đó rồi mở lên cho mình xem.
 ```
 
-Claude làm ra 3 file và mở lên ngay trong app để bạn xem.
+Bạn chỉ lấy mẫu để tham khảo kiểu dáng. Chữ và ảnh trên trang của bạn vẫn là của bạn.
 
-## Bước 6: Chốt một mẫu, sửa tới khi ưng
+## Bước 6: Sửa tới khi ưng
 
-Chọn mẫu bạn thích nhất, nhờ Claude làm thành trang hoàn chỉnh. Muốn sửa gì thì nói như nói với người thật:
-
-```text
-Mình chọn mẫu 2. Làm thành trang hoàn chỉnh với thông tin của mình.
-```
+Thấy chỗ nào chưa đẹp hay cần sửa thì cứ chat với Claude bình thường, như nói với người thật:
 
 ```text
 Đổi màu chủ đạo sang xanh dương, thêm nút gọi điện ở đầu trang.
 ```
 
-Lần đầu Claude sửa file, app sẽ hỏi bạn có cho phép không. Mỗi lần nó sửa, bạn **xem lại thay đổi** rồi mới đồng ý. Trong app có các chế độ tự duyệt (như Auto, Accept edits) hoặc duyệt từng cái (Manual), người mới nên duyệt từng cái cho quen.
+Lần đầu Claude sửa file, app có thể hỏi bạn cho phép. Trong app có chế độ tự duyệt (như Auto, Accept edits) hoặc duyệt từng cái (Manual), người mới nên duyệt từng cái cho quen.
 
 ## Bước 7: Đưa lên mạng bằng Vercel
 

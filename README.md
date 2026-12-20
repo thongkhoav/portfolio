@@ -27,6 +27,28 @@ The portfolio currently features the Task Management App:
 
 Shared profile information lives in `utils/data/personal-data.js`. Experience, education, skills, and project content live in the other files under `utils/data/`.
 
+## Add a blog post
+
+Posts are Vietnamese Markdown files in `content/blog/`. The file name becomes the link: `content/blog/ten-bai.md` is `/blog/ten-bai` (a-z, 0-9 and dashes only).
+
+```markdown
+---
+title: Tiêu đề bài
+description: Một hai câu tóm tắt, hiện ở danh sách bài và khi chia sẻ link.
+date: 2026-12-20
+category: Hướng dẫn AI            # or: Làm web cho doanh nghiệp
+cover: /blog/ten-bai/cover.webp
+coverAlt: Ảnh bìa cho thấy gì
+draft: true                       # optional: hidden on the live site, visible on preview deploys
+---
+
+Nội dung bài. Ảnh trong bài:
+
+![Ảnh cho thấy gì](/blog/ten-bai/hinh-1.webp "Chú thích dưới ảnh (không bắt buộc)")
+```
+
+Put the images in `public/blog/<slug>/`. Code blocks get a Copy button, so sample prompts go in a ```` ```text ```` block. Run `npm test` before pushing: it fails on a missing cover, an image without alt text or a link to a post that does not exist.
+
 ## Local Development
 
 ```bash

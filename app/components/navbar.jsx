@@ -2,7 +2,7 @@
 
 import { getDict, pathFor } from "@/utils/i18n/dictionary";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { HiOutlineMenuAlt3, HiX } from "react-icons/hi";
 import { FlagGB, FlagVN } from "./helper/flags";
@@ -18,6 +18,7 @@ function Navbar({ lang = "en" }) {
   const t = getDict(lang).nav;
   const base = pathFor(lang);
   const router = useRouter();
+  const onBlog = usePathname()?.startsWith("/blog");
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState("");
@@ -82,6 +83,17 @@ function Navbar({ lang = "en" }) {
               </Link>
             </li>
           ))}
+          <li>
+            <Link
+              href="/blog"
+              aria-current={onBlog ? "page" : undefined}
+              className={`rounded-full px-3 py-1.5 text-sm transition-colors ${
+                onBlog ? "bg-brand-soft font-semibold text-heading" : "text-muted hover:text-heading"
+              }`}
+            >
+              Blog
+            </Link>
+          </li>
         </ul>
 
         <div className="flex items-center gap-2">
@@ -145,6 +157,16 @@ function Navbar({ lang = "en" }) {
               </Link>
             </li>
           ))}
+          <li className="border-t border-line/60">
+            <Link
+              href="/blog"
+              onClick={() => setOpen(false)}
+              aria-current={onBlog ? "page" : undefined}
+              className={`block py-3 text-base ${onBlog ? "font-semibold text-heading" : "text-text"}`}
+            >
+              Blog
+            </Link>
+          </li>
         </ul>
       </div>
     </header>

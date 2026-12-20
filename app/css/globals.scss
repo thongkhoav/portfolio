@@ -286,3 +286,220 @@ button:not(:disabled),
     animation: none;
   }
 }
+
+/* Blog post body, written in Markdown (content/blog). Tailwind resets headings,
+   lists and tables, so everything a post can contain is styled here. */
+.post-body {
+  font-size: 1.125rem;
+  line-height: 1.75;
+  color: var(--color-text);
+  overflow-wrap: break-word;
+
+  > * + * {
+    margin-top: 1.25em;
+  }
+
+  h2 {
+    margin-top: 2.4em;
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    color: var(--color-heading);
+    text-wrap: balance;
+    scroll-margin-top: 5rem;
+  }
+
+  h3 {
+    margin-top: 1.9em;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--color-heading);
+  }
+
+  h2 + *,
+  h3 + * {
+    margin-top: 0.6em;
+  }
+
+  strong {
+    color: var(--color-heading);
+    font-weight: 650;
+  }
+
+  /* Heading-coloured text keeps AA contrast on both themes; the yellow
+     underline marks it as a link. */
+  a {
+    color: var(--color-heading);
+    text-decoration: underline;
+    text-decoration-color: var(--color-brand);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+  }
+
+  a:hover {
+    text-decoration-color: var(--color-accent);
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
+
+  ul,
+  ol {
+    padding-left: 1.4em;
+  }
+
+  ul {
+    list-style: disc;
+  }
+
+  ol {
+    list-style: decimal;
+  }
+
+  li + li {
+    margin-top: 0.4em;
+  }
+
+  li::marker {
+    color: var(--color-muted);
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 1rem;
+    border: 1px solid var(--color-line);
+  }
+
+  figure {
+    margin-block: 2em;
+  }
+
+  figcaption {
+    margin-top: 0.6em;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--color-muted);
+  }
+
+  blockquote {
+    border-left: 3px solid var(--color-brand);
+    padding-left: 1em;
+    color: var(--color-muted);
+  }
+
+
+  hr {
+    margin-block: 2.5em;
+    border-color: var(--color-line);
+  }
+
+  :not(pre) > code {
+    border-radius: 0.3em;
+    background: var(--color-surface-2);
+    padding: 0.1em 0.35em;
+    font-family: var(--font-mono);
+    font-size: 0.88em;
+  }
+
+  /* Sample prompts to copy: wrap like normal text, with a Copy button. */
+  pre {
+    position: relative;
+    border: 1px solid var(--color-line);
+    border-radius: 0.9rem;
+    background: var(--color-brand-soft);
+    padding: 1em 1.1em;
+    padding-top: 2.6em;
+    font-size: 1rem;
+    line-height: 1.65;
+    white-space: pre-wrap;
+  }
+
+  pre code {
+    font-family: var(--font-sans);
+    color: var(--color-heading);
+  }
+
+  pre code.language-sh,
+  pre code.language-bash {
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+  }
+
+  .copy-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    min-height: 2.25rem;
+    border-radius: 999px;
+    border: 1px solid var(--color-line);
+    background: var(--color-ink);
+    padding: 0 0.9rem;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--color-heading);
+    transition: border-color 150ms;
+  }
+
+  .copy-btn:hover {
+    border-color: var(--color-brand);
+  }
+
+  .copy-btn:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--color-line);
+    border-radius: 0.9rem;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.98rem;
+    line-height: 1.55;
+  }
+
+  th,
+  td {
+    padding: 0.7em 0.9em;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  th {
+    background: var(--color-surface-2);
+    color: var(--color-heading);
+    font-weight: 650;
+  }
+
+  tr:last-child td {
+    border-bottom: 0;
+  }
+
+  details {
+    border: 1px solid var(--color-line);
+    border-radius: 0.9rem;
+    padding: 0.8em 1em;
+  }
+
+  details > * + * {
+    margin-top: 0.75em;
+  }
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--color-heading);
+  }
+}

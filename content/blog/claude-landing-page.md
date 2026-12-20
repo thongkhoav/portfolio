@@ -38,7 +38,11 @@ Phải dùng app chứ không dùng bản web, vì chỉ trong app thì Claude m
 | Model Opus, mạnh hơn | Không có | Có |
 | Lượt dùng | Giới hạn | Nhiều hơn Free |
 
+Gói Pro không có sẵn model **Fable**: muốn dùng thì phải trả thêm, chỉ gói Max và Ultra mới có sẵn. Làm một trang giới thiệu thì Opus là đủ.
+
 Mua xong thì mở app và đăng nhập bằng tài khoản vừa mua.
+
+**Mẹo chọn model:** ở ô chọn model ngay dưới khung chat, bạn cứ chọn **Opus**. Trong đó có mục **Effort**, tức là mức Claude nghĩ kỹ trước khi làm. Bạn để **medium** hoặc **high** là được: medium cho việc thường ngày, high khi muốn nó kiểm lại kỹ hơn. Mức cao hơn nữa thì tốn lượt dùng nhanh hơn mà làm trang giới thiệu cũng không cần.
 
 ## Bước 3: Mở tab Code, kể cho Claude nghe về mình
 
@@ -187,6 +191,7 @@ Mình xem các trang chính thức này ngày 20/12/2026. Giá và tên nút tro
 
 - [Claude: bảng giá các gói](https://claude.com/pricing)
 - [Claude Code: bắt đầu với app trên máy tính](https://code.claude.com/docs/en/desktop-quickstart)
+- [Claude Code: chọn model và mức effort](https://code.claude.com/docs/en/model-config)
 - [Vercel: gói Hobby](https://vercel.com/docs/plans/hobby)
 - [Vercel CLI](https://vercel.com/docs/cli)
 - [GitHub CLI](https://cli.github.com/manual/)

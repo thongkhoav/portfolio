@@ -111,14 +111,16 @@ test("features the Task Management App and the RAG assistant with public source 
   assert.equal(projectsData[0].demo, "https://fe-task-nextjs.vercel.app");
 });
 
-test("removes the blog integration from the homepage and navigation", async () => {
+// The old dev.to feed stays gone; the navbar links to the site's own /blog.
+test("removes the dev.to blog integration from the homepage and navigation", async () => {
   const [homeSource, navbarSource] = await Promise.all([
     readSource("../app/page.js"),
     readSource("../app/components/navbar.jsx"),
   ]);
 
   assert.doesNotMatch(homeSource, /dev\.to|<Blog|homepage\/blog/);
-  assert.doesNotMatch(navbarSource, /\/blog|BLOGS/i);
+  assert.doesNotMatch(navbarSource, /dev\.to|BLOGS/);
+  assert.match(navbarSource, /href="\/blog"/);
 });
 
 test("removes the contact form and Telegram/Gmail integrations", async () => {

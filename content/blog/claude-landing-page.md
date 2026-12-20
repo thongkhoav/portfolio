@@ -65,11 +65,13 @@ Câu cuối giúp Claude hỏi lại những gì còn thiếu, thay vì tự đo
 
 ## Bước 4: Xem mẫu để biết mình thích kiểu gì
 
-Người mới thường khó hình dung mình muốn trang trông ra sao. Trước khi nhờ Claude làm, bạn lướt qua mấy trang mẫu miễn phí, thấy trang nào ưng thì **lưu link hoặc chụp màn hình** lại.
+Người mới thường khó hình dung mình muốn trang trông ra sao. Trước khi nhờ Claude làm, bạn lướt qua mấy trang sưu tầm web đẹp dưới đây, thấy trang nào ưng thì **lưu link hoặc chụp màn hình** lại. Không cần biết code, chỉ cần xem.
 
-- [Vercel Templates, mục Portfolio](https://vercel.com/templates/portfolio)
-- [Astro Themes](https://astro.build/themes/), ví dụ Prima Persona, Astrofy
-- [Colorlib, các mẫu web miễn phí](https://colorlib.com/wp/free-website-templates/)
+- [One Page Love, mục Personal](https://onepagelove.com/genre/personal): hơn 400 trang giới thiệu cá nhân một trang, lọc được theo kiểu (tối giản, nhiều màu…) và theo màu. Dễ lướt nhất cho người mới.
+- [Land-book, mục Portfolio](https://land-book.com/design/portfolio): trang portfolio đẹp được chọn tay, cập nhật mỗi ngày.
+- [Framer, mẫu Portfolio](https://www.framer.com/marketplace/templates/categories/portfolio/): chia theo nghề như nghệ sĩ, nhiếp ảnh, CV, bấm vào xem được trang chạy thật. Nhiều mẫu ở đây là mẫu bán, bạn chỉ cần xem và chụp lại kiểu mình thích.
+
+Muốn xem những trang "đẹp nhất" thì có thêm [Awwwards, mục Portfolio](https://www.awwwards.com/websites/portfolio/), nhưng trang ở đó thường cầu kỳ, nhiều hiệu ứng, khó làm giống cho trang đầu tiên.
 
 Bạn chỉ lấy mẫu để tham khảo kiểu dáng. Chữ và ảnh trên trang của bạn vẫn là của bạn.
 

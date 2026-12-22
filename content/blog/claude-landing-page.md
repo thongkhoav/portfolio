@@ -5,7 +5,6 @@ date: 2026-12-20
 category: Hướng dẫn AI
 cover: /blog/claude-landing-page/cover.webp
 coverAlt: Ảnh Thống Khoa ngồi làm việc bên cạnh hình vẽ một trang giới thiệu đang chạy ở địa chỉ vercel.app
-draft: true
 ---
 
 Đây là bản đầy đủ của video "Tự làm web cho mình bằng Claude" trên TikTok. Bạn làm theo từng bước, câu nhắn nào cũng có nút **Copy** để dán thẳng vào Claude.
